@@ -1,0 +1,136 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+  background: radial-gradient(circle at top, #2b3560 0, #050816 55%, #02010a 100%);
+  color: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 24px;
+  padding: 28px 24px 24px;
+  box-shadow:
+    0 24px 80px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(148, 163, 184, 0.3);
+  backdrop-filter: blur(20px);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.presets {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.presetButton {
+  flex: 1;
+  border-radius: 999px;
+  padding: 8px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: rgba(15, 23, 42, 0.7);
+  color: #e5e7eb;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s ease-out;
+}
+
+.presetButton:hover {
+  border-color: #a5b4fc;
+  background: rgba(30, 64, 175, 0.6);
+}
+
+.presetButtonActive {
+  border-color: #a855f7;
+  background: linear-gradient(135deg, #4f46e5, #a855f7);
+  color: white;
+  box-shadow: 0 8px 30px rgba(88, 28, 135, 0.7);
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.time {
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.mainButton {
+  flex: 1.4;
+  border-radius: 999px;
+  padding: 10px 14px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 10px 40px rgba(22, 163, 74, 0.6);
+  transition: transform 0.12s ease-out, box-shadow 0.12s ease-out;
+}
+
+.mainButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 45px rgba(22, 163, 74, 0.8);
+}
+
+.secondaryButton {
+  flex: 0.8;
+  border-radius: 999px;
+  padding: 10px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.8);
+  color: #e5e7eb;
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.12s ease-out, border-color 0.12s ease-out;
+}
+
+.secondaryButton:hover {
+  background: rgba(15, 23, 42, 1);
+  border-color: #e5e7eb;
+}
+
+.tip {
+  margin: 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 11px;
+  color: #6b7280;
+  text-align: center;
+}
